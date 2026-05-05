@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FundMatch — Fundraising Platform</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div id="app">
+
+  <!-- Login Screen -->
+  <div id="login-screen" class="center-screen">
+    <div class="login-box">
+      <div class="logo-wrap">
+        <div class="logo-icon">💰</div>
+        <h1>FundMatch</h1>
+        <p class="subtitle">Online Fundraising Platform</p>
+      </div>
+
+      <div id="login-error" class="error-msg hidden"></div>
+
+      <div class="form-group">
+        <label class="form-label">Email address</label>
+        <input id="login-email" type="email" placeholder="Enter your email"/>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input id="login-password" type="password" placeholder="Enter your password"/>
+      </div>
+
+      <button class="btn primary full-width" id="login-btn">Login</button>
+    </div>
+  </div>
+
+  <!-- App Shell (shown after login) -->
+  <div id="app-shell" class="hidden">
+    <nav class="sidebar">
+      <div class="sidebar-logo">💰 FundMatch</div>
+      <ul class="nav-list" id="nav-list"></ul>
+      <div class="sidebar-footer">
+        <div class="user-pill">
+          <div class="avatar" id="nav-avatar"></div>
+          <div>
+            <div class="user-name" id="nav-name"></div>
+            <span class="badge" id="nav-role"></span>
+          </div>
+        </div>
+        <button class="btn sm full-width" id="logout-btn">Sign Out</button>
+      </div>
+    </nav>
+    <main class="main-content" id="main-content"></main>
+  </div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

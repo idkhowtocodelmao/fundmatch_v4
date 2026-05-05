@@ -1,0 +1,7 @@
+vendor/
+*.db
+*.sqlite
+config.php
+.env
+.DS_Store
+Thumbs.db
